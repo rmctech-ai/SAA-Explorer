@@ -11,6 +11,32 @@ An interactive, step-by-step course for the **AWS Certified Solutions Architect 
 
 ---
 
+## 📘 HOW IT WORKS
+
+**Where it fits:** Cloud Engineer lane, step 16 of the [post-CCP study roadmap](https://rmctech-ai.github.io/roadmap.html).
+
+| | |
+|---|---|
+| **The lab** | **📐 Architect Lab**: describe a design in YAML from 40 component types (`alb`, `aurora`, `dynamodb`, `sqs`, `transitgateway`…) plus requirements (`rto_minutes`, `on_prem`, `ordering`…) and RUN REVIEW. It grades like an SAA exam grader plus a Well-Architected reviewer. |
+| **What you type** | A YAML design for an exam-style scenario. |
+| **Course tip** | Each challenge is an exam question: read the requirement words first and pick services from them. |
+| **Then do it for real** | Write one Architecture Decision Record per portfolio project. |
+
+Everything runs in your browser. Nothing touches a real AWS account, so break things freely.
+
+**The study loop (60–90 min per lesson)**
+
+1. Read the overview and the "why" (5 min). Say where you'd use it at work.
+2. Walk the 5 steps with the **Diagram** tab open (20 min). Write down each Memory Hook.
+3. Retype the commands or code in the lab. Don't copy-paste (15 min).
+4. Take the quiz (5 min). Reread the step behind every wrong answer.
+5. Do the ⚑ challenge **without the hint** (15–30 min). Hint only after 15 minutes stuck.
+6. Log it (5 min): one line in your learning log with what you built and what surprised you.
+
+Progress and XP live in this browser's local storage, so study on one browser profile. Sunday: reread the Cheat Sheet and redo one old challenge with no hints.
+
+---
+
 ## ▶ Run it
 
 No build step. Plain HTML/CSS/JS.
